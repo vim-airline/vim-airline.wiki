@@ -33,5 +33,6 @@ Add `set noshowmode` to your vimrc.
 
 
 
+[a]: https://github.com/Lokaltog/vim-powerline
 [d]: https://github.com/tpope/vim-fugitive
 [n]: http://vim.wikia.com/wiki/256_colors_in_vim
