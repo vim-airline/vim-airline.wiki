@@ -18,5 +18,10 @@
 
 ![img](screenshots/badwolf.png)
 
+### solarized dark
+
+![img](screenshots/solarized-dark.png)
+
+
 
 [a]: https://github.com/bling/vim-bufferline
