@@ -26,5 +26,7 @@
 
 ![img](https://f.cloud.github.com/assets/1803997/855867/e94e5428-f530-11e2-8097-fccaa7fdfa66.gif)
 
+### wombat
+![wombat-vim-airline](https://f.cloud.github.com/assets/2400912/857764/c29f3d4c-f558-11e2-9426-38ef71400a21.png)
 
 [a]: https://github.com/bling/vim-bufferline
