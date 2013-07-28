@@ -29,4 +29,7 @@
 ### wombat
 ![wombat-vim-airline](https://f.cloud.github.com/assets/2400912/857764/c29f3d4c-f558-11e2-9426-38ef71400a21.png)
 
+### molokai
+![airline-molokai](https://f.cloud.github.com/assets/1793038/868210/fe19f522-f780-11e2-9603-e454bc39826f.png)
+
 [a]: https://github.com/bling/vim-bufferline
