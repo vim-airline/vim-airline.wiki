@@ -22,6 +22,11 @@
 
 ![img](screenshots/solarized-dark.png)
 
+### solarized light
+
+![solarized-light](https://f.cloud.github.com/assets/24086/883541/3268b182-f98a-11e2-8de4-05cd488cbed1.png)
+
+
 ### luna
 
 ![img](https://f.cloud.github.com/assets/1803997/855867/e94e5428-f530-11e2-8097-fccaa7fdfa66.gif)
