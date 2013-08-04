@@ -18,6 +18,10 @@
 
 ![img](screenshots/badwolf.png)
 
+### powerlineish theme
+
+![img](screenshots/powerlineish.png)
+
 ### solarized dark
 
 ![img](screenshots/solarized-dark.png)
@@ -26,10 +30,9 @@
 
 ![solarized-light](https://f.cloud.github.com/assets/24086/883541/3268b182-f98a-11e2-8de4-05cd488cbed1.png)
 
-
 ### luna
 
-![img](https://f.cloud.github.com/assets/1803997/855867/e94e5428-f530-11e2-8097-fccaa7fdfa66.gif)
+<img src="https://f.cloud.github.com/assets/1803997/855867/e94e5428-f530-11e2-8097-fccaa7fdfa66.gif" style="width:700px" />
 
 ### wombat
 ![wombat-vim-airline](https://f.cloud.github.com/assets/2400912/857764/c29f3d4c-f558-11e2-9426-38ef71400a21.png)
@@ -40,5 +43,21 @@
 ### bubblegum
 
 ![bubble gum theme modes](https://dl.dropboxusercontent.com/u/4078628/bubblegum.png)
+
+### jellybeans
+
+![img](screenshots/jellybeans.png)
+
+### laederon
+
+![img](screenshots/laederon.png)
+
+### ubaryd
+
+![img](screenshots/ubaryd.png)
+
+### tomorrow
+
+![img](screenshots/tomorrow.png)
 
 [a]: https://github.com/bling/vim-bufferline
