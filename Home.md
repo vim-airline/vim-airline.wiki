@@ -1,1 +1,4 @@
-Welcome to the vim-airline wiki!* [FAQ](FAQ)* [Screenshots](Screenshots)
+Welcome to the vim-airline wiki!
+
+* [FAQ](wiki/FAQ)
+* [Screenshots](wiki/Screenshots)
