@@ -16,5 +16,3 @@
 * changing colorschemes
   * updates all windows
   * updates plugin themes
-* switching windows
-  * modified state only applies to windows whose buffers are modified
