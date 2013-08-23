@@ -17,3 +17,4 @@
   * updates all windows
   * updates plugin themes
 * create 5+ splits of the same buffer and start typing in insert mode.  confirm no slowdown.
+* verify all commands work properly
