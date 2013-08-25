@@ -60,4 +60,8 @@
 
 ![img](screenshots/tomorrow.png)
 
+### base16
+
+![img](http://i.imgur.com/q1mgB1W.png)
+
 [a]: https://github.com/bling/vim-bufferline
