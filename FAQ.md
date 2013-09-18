@@ -1,6 +1,6 @@
 ### The powerline font symbols are not showing up
 
-Remember to add `let g:airline_powerline_fonts = 1` to your vimrc. 
+Adding `let g:airline_powerline_fonts = 1` to your vimrc will automatically populate the `g:airline_symbols` dictionary with the proper font glyphs for various symbols.
 
 Also, the older deprecated [vim-powerline][a] uses different font codes compared to the current [powerline][b], and the switch above will automatically select codes from the new version.  If you want to use the old font codes, you can `:h airline` and copy/paste the configuration variables in the customization section.
 
@@ -46,6 +46,9 @@ Add `set noshowmode` to your vimrc.
 
 For more details see this [issue](https://github.com/bling/vim-airline/issues/78).  This appears to depend on the version of Vim installed.  Upgrade to the newest version available.
 
+### You see things like `^^^^^` in the statusline.
+
+Try adding `set fillchars+=stl:\ ,stlnc:\ ` to your vimrc.  Also, make sure you're using a colorscheme that has different `StatusLine` and `StatusLineNC` highlight groups.
 
 [a]: https://github.com/Lokaltog/vim-powerline
 [b]: https://github.com/Lokaltog/powerline
