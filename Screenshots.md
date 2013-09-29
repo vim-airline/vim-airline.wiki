@@ -22,11 +22,11 @@
 
 ![img](screenshots/powerlineish.png)
 
-### solarized dark
+### solarized light
 
 ![img](https://f.cloud.github.com/assets/1532071/1187457/de14bf56-237b-11e3-9652-83eb8fbaf7dd.png)
 
-### solarized light
+### solarized dark
 
 ![solarized-light](https://f.cloud.github.com/assets/1532071/1187458/e24a68aa-237b-11e3-9812-9bbc58a804d6.png)
 
