@@ -68,4 +68,8 @@
 
 ![screen shot 2013-09-25 at 11 29 26 pm](https://f.cloud.github.com/assets/3297539/1210876/bab57da2-2600-11e3-9107-8ce7503d68c3.png)
 
+### sol
+
+![test2](https://f.cloud.github.com/assets/1803997/1275020/24bb8f2a-2de0-11e3-9920-fbc90f2b3caf.png)
+
 [a]: https://github.com/bling/vim-bufferline
