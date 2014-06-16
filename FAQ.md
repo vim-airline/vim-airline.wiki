@@ -19,7 +19,7 @@ You are likely using the [fontconfig](https://powerline.readthedocs.org/en/lates
 
 #### There is a pause when leaving insert mode
 
-You need to set `ttimeoutlen` to a low number; 50 is recommended.
+You need to set `timeoutlen` to a low number; 50 is recommended.
 
 #### There is a pause when entering insert mode
 
