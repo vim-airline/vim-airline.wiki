@@ -72,4 +72,8 @@
 
 ![test2](https://f.cloud.github.com/assets/1803997/1275020/24bb8f2a-2de0-11e3-9920-fbc90f2b3caf.png)
 
+### papercolor
+
+![NLKNguyen/papercolor-theme](https://cloud.githubusercontent.com/assets/4667129/7901257/58c32494-0733-11e5-9ff7-47c4e30b445f.gif)
+
 [a]: https://github.com/bling/vim-bufferline
