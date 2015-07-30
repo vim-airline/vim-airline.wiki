@@ -42,7 +42,7 @@
 
 ### bubblegum
 
-![bubble gum theme modes](https://dl.dropboxusercontent.com/u/4078628/bubblegum.png)
+![bubble gum theme modes](https://cloud.githubusercontent.com/assets/8083459/8994984/9f3f5144-36dc-11e5-8a5f-3465e60f6419.png)
 
 ### jellybeans
 
