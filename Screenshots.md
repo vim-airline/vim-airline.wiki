@@ -76,4 +76,106 @@
 
 ![NLKNguyen/papercolor-theme](https://cloud.githubusercontent.com/assets/4667129/7901257/58c32494-0733-11e5-9ff7-47c4e30b445f.gif)
 
+## full list (without Powerline font, unfortunately)
+
+There's [a repo with screenshots of all Airline themes][n-st-screenshots] (as of 2015-10-23).
+
+### badwolf
+![badwolf](https://github.com/n-st/vim-airline-screenshots/blob/master/badwolf.png)
+
+### base16
+![base16](https://github.com/n-st/vim-airline-screenshots/blob/master/base16.png)
+
+### behelit
+![behelit](https://github.com/n-st/vim-airline-screenshots/blob/master/behelit.png)
+
+### bubblegum
+![bubblegum](https://github.com/n-st/vim-airline-screenshots/blob/master/bubblegum.png)
+
+### dark
+![dark](https://github.com/n-st/vim-airline-screenshots/blob/master/dark.png)
+
+### durant
+![durant](https://github.com/n-st/vim-airline-screenshots/blob/master/durant.png)
+
+### hybridline
+![hybridline](https://github.com/n-st/vim-airline-screenshots/blob/master/hybridline.png)
+
+### hybrid
+![hybrid](https://github.com/n-st/vim-airline-screenshots/blob/master/hybrid.png)
+
+### jellybeans
+![jellybeans](https://github.com/n-st/vim-airline-screenshots/blob/master/jellybeans.png)
+
+### kalisi
+![kalisi](https://github.com/n-st/vim-airline-screenshots/blob/master/kalisi.png)
+
+### kolor
+![kolor](https://github.com/n-st/vim-airline-screenshots/blob/master/kolor.png)
+
+### laederon
+![laederon](https://github.com/n-st/vim-airline-screenshots/blob/master/laederon.png)
+
+### light
+![light](https://github.com/n-st/vim-airline-screenshots/blob/master/light.png)
+
+### lucius
+![lucius](https://github.com/n-st/vim-airline-screenshots/blob/master/lucius.png)
+
+### luna
+![luna](https://github.com/n-st/vim-airline-screenshots/blob/master/luna.png)
+
+### molokai
+![molokai](https://github.com/n-st/vim-airline-screenshots/blob/master/molokai.png)
+
+### monochrome
+![monochrome](https://github.com/n-st/vim-airline-screenshots/blob/master/monochrome.png)
+
+### murmur
+![murmur](https://github.com/n-st/vim-airline-screenshots/blob/master/murmur.png)
+
+### papercolor
+![papercolor](https://github.com/n-st/vim-airline-screenshots/blob/master/papercolor.png)
+
+### powerlineish
+![powerlineish](https://github.com/n-st/vim-airline-screenshots/blob/master/powerlineish.png)
+
+### raven
+![raven](https://github.com/n-st/vim-airline-screenshots/blob/master/raven.png)
+
+### serene
+![serene](https://github.com/n-st/vim-airline-screenshots/blob/master/serene.png)
+
+### silver
+![silver](https://github.com/n-st/vim-airline-screenshots/blob/master/silver.png)
+
+### simple
+![simple](https://github.com/n-st/vim-airline-screenshots/blob/master/simple.png)
+
+### solarized
+![solarized](https://github.com/n-st/vim-airline-screenshots/blob/master/solarized.png)
+
+### sol
+![sol](https://github.com/n-st/vim-airline-screenshots/blob/master/sol.png)
+
+### term
+![term](https://github.com/n-st/vim-airline-screenshots/blob/master/term.png)
+
+### tomorrow
+![tomorrow](https://github.com/n-st/vim-airline-screenshots/blob/master/tomorrow.png)
+
+### ubaryd
+![ubaryd](https://github.com/n-st/vim-airline-screenshots/blob/master/ubaryd.png)
+
+### understated
+![understated](https://github.com/n-st/vim-airline-screenshots/blob/master/understated.png)
+
+### wombat
+![wombat](https://github.com/n-st/vim-airline-screenshots/blob/master/wombat.png)
+
+### zenburn
+![zenburn](https://github.com/n-st/vim-airline-screenshots/blob/master/zenburn.png)
+
+
 [a]: https://github.com/bling/vim-bufferline
+[n-st-screenshots]: https://github.com/n-st/vim-airline-screenshots
