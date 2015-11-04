@@ -1,3 +1,10 @@
+
+## Change the `vim-airline` theme
+
+`:AirlineTheme {theme-name}`
+Displays or changes the current theme.
+
+
 ### dark theme with a regular font
 
 ![img](screenshots/dark.png)
