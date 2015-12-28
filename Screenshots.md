@@ -83,6 +83,10 @@ Displays or changes the current theme.
 
 ![NLKNguyen/papercolor-theme](https://cloud.githubusercontent.com/assets/4667129/7901257/58c32494-0733-11e5-9ff7-47c4e30b445f.gif)
 
+### distinguished
+
+![distinguished-screenshot](https://cloud.githubusercontent.com/assets/7629614/12027018/2aa20464-ad86-11e5-9313-10dd975aed43.png)
+
 ## full list (without Powerline font, unfortunately)
 
 There's [a repo with screenshots of all Airline themes][n-st-screenshots] (as of 2015-10-23).
