@@ -105,6 +105,14 @@ But (especially if you are using a bundler to install airline), you may prefer t
 4. To make it load on startup, add to your `.vimrc`:  
    `:let g:airline_theme='your_theme_name'`
 
+#### I am seeing lot of `AirlineTabRefresh` messages when creatig new splits. How can I get rid of them?
+
+It seems, sometimes Vim does not create the correct mapping. Please add this mapping to your vimrc file:
+
+`:noremap <silent> <Plug>AirlineTablineRefresh :set mod!<CR>`
+
+If you happen to know, how to reproduce the issue on how to make Vim create those invalide maps, please mention in ticket #1029. 
+
 [a]: https://github.com/Lokaltog/vim-powerline
 [b]: https://github.com/Lokaltog/powerline
 [d]: https://github.com/tpope/vim-fugitive
