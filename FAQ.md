@@ -111,7 +111,7 @@ It seems, sometimes Vim does not create the correct mapping. Please add this map
 
 `:noremap <silent> <Plug>AirlineTablineRefresh :set mod!<CR>`
 
-If you happen to know, how to reproduce the issue on how to make Vim create those invalide maps, please mention in ticket #1029. 
+If you happen to know, how to reproduce the issue on how to make Vim create those invalide maps, please mention in ticket [1029](https://github.com/vim-airline/vim-airline/issues/1029). 
 
 [a]: https://github.com/Lokaltog/vim-powerline
 [b]: https://github.com/Lokaltog/powerline
