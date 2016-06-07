@@ -45,7 +45,7 @@ Try various combinations of the above and you'll eventually find something that 
 
 #### There is a pause when leaving insert mode
 
-You need to set `timeoutlen` to a low number; 50 is recommended.
+You need to set `ttimeoutlen`; 10 is a good number to start with. Many places say to edit `timeoutlen`, but that could conflict with other plugins.
 
 #### There is a pause when entering insert mode
 
