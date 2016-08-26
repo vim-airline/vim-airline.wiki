@@ -83,6 +83,9 @@ Displays or changes the current theme.
 
 ![NLKNguyen/papercolor-theme](https://cloud.githubusercontent.com/assets/4667129/7901257/58c32494-0733-11e5-9ff7-47c4e30b445f.gif)
 
+### Cobalt 2
+![Cobalt 2 Adaptation vim Airline](https://lostwebdesigns.com/content/uploads/2016/08/vim-airline-cobalt2-1.jpg)
+
 ### distinguished
 
 ![distinguished-screenshot](https://cloud.githubusercontent.com/assets/7629614/12027018/2aa20464-ad86-11e5-9313-10dd975aed43.png)
