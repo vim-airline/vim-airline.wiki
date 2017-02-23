@@ -15,7 +15,7 @@ The first point is self-explanatory.  We like friendly faces over strangers.  Th
 
 ## Code
 
-If you're on GitHub, this is probably your natural element.  Bugs need to get fixed, features need to get implemented.  PRs need to be tested and merged, or rejected if it doesn't suite the project goals.
+If you're on GitHub, this is probably your natural element.  Bugs need to get fixed, features need to get implemented, and documentation must be maintained.  PRs need to be tested and merged, or rejected if it doesn't suit the project goals.
 
 ## Issue Triage
 
