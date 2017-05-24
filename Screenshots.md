@@ -37,6 +37,7 @@ Displays or changes the current theme.
 
 ![solarized-light](https://f.cloud.github.com/assets/1532071/1187458/e24a68aa-237b-11e3-9812-9bbc58a804d6.png)
 
+To use solarized dark, set `:AirlineTheme solarized` and add the following to your .vimrc: `let g:airline_solarized_bg='dark'`
 ### luna
 
 <img src="https://f.cloud.github.com/assets/1803997/855867/e94e5428-f530-11e2-8097-fccaa7fdfa66.gif" style="width:700px" />
