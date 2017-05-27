@@ -94,7 +94,7 @@ To use solarized dark, set `:AirlineTheme solarized` and add the following to yo
 
 ![distinguished-screenshot](https://cloud.githubusercontent.com/assets/7629614/12027018/2aa20464-ad86-11e5-9313-10dd975aed43.png)
 
-### Minimalist
+### minimalist
 
 ![minimalist](https://cloud.githubusercontent.com/assets/8542502/26410210/ced7f5c2-40cc-11e7-9606-31daeb476f17.png)
 
