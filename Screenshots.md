@@ -25,6 +25,9 @@ Displays or changes the current theme.
 
 ![img](screenshots/badwolf.png)
 
+### deus theme 
+![img](https://github.com/ajmwagar/vim-deus/blob/master/screencaps/Airline.png)
+
 ### powerlineish theme
 
 ![img](screenshots/powerlineish.png)
