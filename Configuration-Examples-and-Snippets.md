@@ -12,7 +12,7 @@ set laststatus=2
 
 ## Dynamically change accent of a vim-airline section (requires [AsyncRun](https://github.com/skywind3000/asyncrun.vim))
 
-[Screencast](https://asciinema.org/a/136184)
+[![asciicast](https://asciinema.org/a/136184.png)](https://asciinema.org/a/136184)
 
     augroup vimrc
       " Auto rebuild C/C++ project when source file is updated, asynchronously
