@@ -101,6 +101,10 @@ To use solarized dark, set `:AirlineTheme solarized` and add the following to yo
 
 ![minimalist](https://cloud.githubusercontent.com/assets/8542502/26410210/ced7f5c2-40cc-11e7-9606-31daeb476f17.png)
 
+### violet
+
+![violet](https://user-images.githubusercontent.com/8850248/32978911-4266e7ce-cc86-11e7-961d-c3e824111b14.png)
+
 ## full list (without Powerline font, unfortunately)
 
 There's [a repo with screenshots of all Airline themes][n-st-screenshots] (as of 2015-10-23).
