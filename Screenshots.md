@@ -110,7 +110,7 @@ To use solarized dark, set `:AirlineTheme solarized` and add the following to yo
 There's [a repo with screenshots of all Airline themes][n-st-screenshots] (as of 2015-10-23).
 
 ### angr
-![angr](http://zacanger.com/airline-theme.png)
+![angr](http://zacanger.com/assets/angr-airline-theme.png)
 
 ### badwolf
 ![badwolf](https://github.com/n-st/vim-airline-screenshots/blob/master/badwolf.png)
