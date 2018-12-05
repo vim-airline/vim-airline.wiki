@@ -3,6 +3,12 @@ or describes special configurations.
 
 Feel free to add your special configuration, if it fixes a need.
 
+## Create an airline extension
+
+Read `:help airline-writing-extensions` and [see example.vim](https://github.com/vim-airline/vim-airline/blob/master/autoload/airline/extensions/example.vim) for how you'd create an extension. You could create a PR to add this extension to vim-airline or include it as part of your plugin. Either way, it must be in a `autoload/airline/extensions/` folder.
+
+To prevent vim-airline from loading your extension when your plugin is not loaded, edit `airline#extensions#load()` in [autoload/airline/extensions.vim](https://github.com/vim-airline/vim-airline/blob/master/autoload/airline/extensions.vim).
+
 ## Dynamically change accent of a vim-airline section (requires [AsyncRun](https://github.com/skywind3000/asyncrun.vim))
 
 [![asciicast](https://asciinema.org/a/136184.png)](https://asciinema.org/a/136184)
