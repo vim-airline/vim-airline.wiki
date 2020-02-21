@@ -1,1 +1,1 @@
-https://github.com/vim-airline/vim-airline/wiki.git
+https://github.com/vim-airline/vim-airline/wiki
