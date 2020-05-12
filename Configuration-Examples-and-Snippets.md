@@ -74,7 +74,10 @@ To prevent vim-airline from loading your extension when your plugin is not loade
 ## Integration with [vim-obsession](https://github.com/tpope/vim-obsession)
 Prepend a '$' when obsession is enabled ([origin](https://github.com/vim-airline/vim-airline/issues/777#issuecomment-113704356))
 ```viml
-let g:airline_section_z = airline#section#create(['%{ObsessionStatus(''$'', '''')}', 'windowswap', '%3p%% ', 'linenr', ':%3v '])
+function! AirlineInit()
+    let g:airline_section_z = airline#section#create(['%{ObsessionStatus(''$'', '''')}', 'windowswap', '%3p%% ', 'linenr', ':%3v '])
+endfunction
+autocmd User AirlineAfterInit call AirlineInit()
 ```
 
 ## Overriding the inactive statusline
